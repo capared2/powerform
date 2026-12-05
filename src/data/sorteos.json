@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T22:00:25.934Z",
+  "actualizado": "2026-12-05T21:54:17.820Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
@@ -15,7 +15,6 @@
         ],
         "powerball": 16,
         "powerplay": 4,
-        "jackpot_ganado": false,
         "doble_jugada": {
           "blancos": [
             5,
@@ -28,29 +27,27 @@
         }
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-05",
-        "premio_estimado": 95000000,
-        "premio_efectivo": 40000000
+        "fecha": "2026-12-05"
       }
     },
     "megamillions": {
       "juego": "megamillions",
       "nombre": "Mega Millions",
       "sorteo": {
-        "fecha": "2026-12-01",
+        "fecha": "2026-12-04",
         "blancos": [
-          11,
-          26,
-          29,
-          31,
-          52
+          10,
+          17,
+          23,
+          33,
+          49
         ],
-        "megaball": 10
+        "megaball": 13
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-04",
-        "premio_estimado": 734000000,
-        "premio_efectivo": 311200000
+        "fecha": "2026-12-08",
+        "premio_estimado": 781000000,
+        "premio_efectivo": 328000000
       }
     },
     "lottoamerica": {
@@ -98,19 +95,19 @@
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-03",
+        "fecha": "2026-12-04",
         "blancos": [
-          10,
-          16
+          2,
+          14
         ],
         "rojos": [
-          3,
-          4
+          16,
+          19
         ],
         "jackpot_ganado": false
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-04",
+        "fecha": "2026-12-05",
         "premio_estimado": 22000,
         "premio_descripcion": "Premio mayor: $22,000"
       }
