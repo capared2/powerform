@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T13:50:08.919Z",
+  "actualizado": "2026-12-06T21:53:41.352Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
@@ -15,17 +15,7 @@
         ],
         "powerball": 7,
         "powerplay": 2,
-        "jackpot_ganado": false,
-        "doble_jugada": {
-          "blancos": [
-            5,
-            14,
-            31,
-            33,
-            50
-          ],
-          "powerball": 24
-        }
+        "jackpot_ganado": false
       },
       "proximo_sorteo": {
         "fecha": "2026-12-07",
