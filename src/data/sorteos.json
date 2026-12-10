@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T05:03:27.614Z",
+  "actualizado": "2026-12-10T20:01:16.516Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
@@ -15,7 +15,6 @@
         ],
         "powerball": 5,
         "powerplay": 2,
-        "jackpot_ganado": false,
         "doble_jugada": {
           "blancos": [
             12,
@@ -28,9 +27,7 @@
         }
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-09",
-        "premio_estimado": 126000000,
-        "premio_efectivo": 53000000
+        "fecha": "2026-12-12"
       }
     },
     "megamillions": {
