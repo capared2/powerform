@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T20:01:16.516Z",
+  "actualizado": "2026-12-12T07:04:52.817Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
@@ -15,6 +15,7 @@
         ],
         "powerball": 5,
         "powerplay": 2,
+        "jackpot_ganado": false,
         "doble_jugada": {
           "blancos": [
             12,
@@ -27,7 +28,9 @@
         }
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-12"
+        "fecha": "2026-12-12",
+        "premio_estimado": 20000000,
+        "premio_efectivo": 8600000
       }
     },
     "megamillions": {
@@ -69,7 +72,7 @@
       "proximo_sorteo": {
         "fecha": "2026-12-12",
         "premio_estimado": 5120000,
-        "premio_efectivo": 2150000
+        "premio_efectivo": 2180000
       }
     },
     "cash4life": {
@@ -95,20 +98,19 @@
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-09",
+        "fecha": "2026-12-10",
         "blancos": [
-          6,
-          8
+          16,
+          24
         ],
         "rojos": [
-          5,
-          23
+          22,
+          26
         ],
-        "jackpot_ganado": true,
-        "ganador_estado": "WY"
+        "jackpot_ganado": false
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-10",
+        "fecha": "2026-12-11",
         "premio_estimado": 22000,
         "premio_descripcion": "Premio mayor: $22,000"
       }
