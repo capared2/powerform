@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T05:05:54.280Z",
+  "actualizado": "2026-12-15T11:27:59.418Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
@@ -14,17 +14,7 @@
           55
         ],
         "powerball": 25,
-        "powerplay": 2,
-        "doble_jugada": {
-          "blancos": [
-            9,
-            31,
-            33,
-            44,
-            49
-          ],
-          "powerball": 11
-        }
+        "powerplay": 2
       },
       "proximo_sorteo": {
         "fecha": "2026-12-14"
@@ -54,22 +44,22 @@
       "juego": "lottoamerica",
       "nombre": "Lotto America",
       "sorteo": {
-        "fecha": "2026-12-12",
+        "fecha": "2026-12-14",
         "blancos": [
-          15,
-          26,
-          44,
+          16,
+          29,
           46,
-          50
+          47,
+          52
         ],
-        "star_ball": 6,
+        "star_ball": 5,
         "all_star_bonus": 2,
         "jackpot_ganado": false
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-14",
-        "premio_estimado": 5210000,
-        "premio_efectivo": 2220000
+        "fecha": "2026-12-16",
+        "premio_estimado": 5410000,
+        "premio_efectivo": 2310000
       }
     },
     "cash4life": {
@@ -95,20 +85,19 @@
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-12",
+        "fecha": "2026-12-14",
         "blancos": [
-          3,
-          12
+          2,
+          11
         ],
         "rojos": [
-          1,
-          21
+          3,
+          16
         ],
-        "jackpot_ganado": true,
-        "ganador_estado": "KS"
+        "jackpot_ganado": false
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-13",
+        "fecha": "2026-12-15",
         "premio_estimado": 22000,
         "premio_descripcion": "Premio mayor: $22,000"
       }
