@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:01:08.926Z",
+  "actualizado": "2026-12-18T18:56:22.161Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
@@ -69,7 +69,7 @@
       "proximo_sorteo": {
         "fecha": "2026-12-19",
         "premio_estimado": 5640000,
-        "premio_efectivo": 2410000
+        "premio_efectivo": 2380000
       }
     },
     "cash4life": {
@@ -95,19 +95,19 @@
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-16",
+        "fecha": "2026-12-17",
         "blancos": [
-          1,
-          8
+          17,
+          19
         ],
         "rojos": [
-          5,
-          13
+          13,
+          17
         ],
         "jackpot_ganado": false
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-17",
+        "fecha": "2026-12-18",
         "premio_estimado": 22000,
         "premio_descripcion": "Premio mayor: $22,000"
       }
