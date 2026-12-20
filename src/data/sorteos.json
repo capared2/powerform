@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T18:27:42.963Z",
+  "actualizado": "2026-12-20T10:19:31.845Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
@@ -14,23 +14,10 @@
           67
         ],
         "powerball": 16,
-        "powerplay": 2,
-        "jackpot_ganado": false,
-        "doble_jugada": {
-          "blancos": [
-            22,
-            26,
-            31,
-            36,
-            50
-          ],
-          "powerball": 4
-        }
+        "powerplay": 2
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-19",
-        "premio_estimado": 60000000,
-        "premio_efectivo": 25300000
+        "fecha": "2026-12-19"
       }
     },
     "megamillions": {
@@ -57,22 +44,22 @@
       "juego": "lottoamerica",
       "nombre": "Lotto America",
       "sorteo": {
-        "fecha": "2026-12-16",
+        "fecha": "2026-12-19",
         "blancos": [
-          14,
-          15,
-          25,
-          33,
-          39
+          8,
+          18,
+          27,
+          42,
+          50
         ],
-        "star_ball": 5,
-        "all_star_bonus": 2,
+        "star_ball": 1,
+        "all_star_bonus": 5,
         "jackpot_ganado": false
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-19",
-        "premio_estimado": 5640000,
-        "premio_efectivo": 2380000
+        "fecha": "2026-12-21",
+        "premio_estimado": 5870000,
+        "premio_efectivo": 2470000
       }
     },
     "cash4life": {
@@ -98,19 +85,20 @@
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "blancos": [
-          18,
-          19
+          3,
+          18
         ],
         "rojos": [
-          2,
-          14
+          4,
+          25
         ],
-        "jackpot_ganado": false
+        "jackpot_ganado": true,
+        "ganador_estado": "KS"
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-20",
         "premio_estimado": 22000,
         "premio_descripcion": "Premio mayor: $22,000"
       }
