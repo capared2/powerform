@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T18:52:52.718Z",
+  "actualizado": "2026-12-27T11:21:35.896Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
@@ -14,23 +14,10 @@
           64
         ],
         "powerball": 19,
-        "powerplay": 2,
-        "jackpot_ganado": false,
-        "doble_jugada": {
-          "blancos": [
-            18,
-            20,
-            31,
-            39,
-            56
-          ],
-          "powerball": 3
-        }
+        "powerplay": 2
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-26",
-        "premio_estimado": 113000000,
-        "premio_efectivo": 47500000
+        "fecha": "2026-12-26"
       }
     },
     "megamillions": {
@@ -57,22 +44,22 @@
       "juego": "lottoamerica",
       "nombre": "Lotto America",
       "sorteo": {
-        "fecha": "2026-12-23",
+        "fecha": "2026-12-26",
         "blancos": [
-          2,
-          13,
-          16,
-          20,
-          31
+          14,
+          15,
+          22,
+          34,
+          41
         ],
-        "star_ball": 5,
-        "all_star_bonus": 2,
+        "star_ball": 8,
+        "all_star_bonus": 3,
         "jackpot_ganado": false
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-26",
-        "premio_estimado": 6290000,
-        "premio_efectivo": 2640000
+        "fecha": "2026-12-28",
+        "premio_estimado": 6510000,
+        "premio_efectivo": 2730000
       }
     },
     "cash4life": {
@@ -98,19 +85,19 @@
       "juego": "2by2",
       "nombre": "2by2",
       "sorteo": {
-        "fecha": "2026-12-25",
+        "fecha": "2026-12-26",
         "blancos": [
-          16,
-          23
+          1,
+          8
         ],
         "rojos": [
           2,
-          3
+          11
         ],
         "jackpot_ganado": false
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-26",
+        "fecha": "2026-12-27",
         "premio_estimado": 22000,
         "premio_descripcion": "Premio mayor: $22,000"
       }
