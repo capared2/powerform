@@ -1,23 +1,33 @@
 {
-  "actualizado": "2026-12-31T12:37:43.374Z",
+  "actualizado": "2026-12-31T20:55:56.393Z",
   "juegos": {
     "powerball": {
       "juego": "powerball",
       "nombre": "Powerball",
       "sorteo": {
-        "fecha": "2026-12-28",
+        "fecha": "2026-12-30",
         "blancos": [
-          12,
-          39,
-          40,
-          43,
-          53
+          8,
+          11,
+          22,
+          30,
+          58
         ],
-        "powerball": 18,
-        "powerplay": 2
+        "powerball": 10,
+        "powerplay": 3,
+        "doble_jugada": {
+          "blancos": [
+            5,
+            23,
+            27,
+            46,
+            54
+          ],
+          "powerball": 19
+        }
       },
       "proximo_sorteo": {
-        "fecha": "2026-12-30"
+        "fecha": "2027-01-02"
       }
     },
     "megamillions": {
