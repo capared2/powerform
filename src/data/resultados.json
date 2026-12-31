@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-29T12:56:36.910Z",
+  "actualizado": "2026-12-31T12:37:43.026Z",
   "sorteos": [
+    {
+      "fecha": "2026-12-30",
+      "blancos": [
+        8,
+        11,
+        22,
+        30,
+        58
+      ],
+      "powerball": 10,
+      "powerplay": 3
+    },
     {
       "fecha": "2026-12-28",
       "blancos": [
